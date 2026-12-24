@@ -92,6 +92,38 @@
     </div>
   </section>
 
+  <!-- FEATURED: AI LEARNING PATH AGENT -->
+  <section id="learning-path-agent" style="padding: 72px 24px; background: var(--surface);">
+    <div style="max-width: 1080px; margin: 0 auto;">
+      <div style="text-align: center; max-width: 640px; margin: 0 auto 40px;">
+        <p style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #b1642f; font-weight: 600; margin-bottom: 10px;">Featured Project | AI Workflow and API Tutorial</p>
+        <h2 style="font-size: 30px; line-height: 1.2; color: var(--text); margin-bottom: 12px;">AI Learning Path Agent</h2>
+        <p style="font-size: 15.5px; line-height: 1.6; color: var(--text-muted);">A Dify and Claude workflow that turns a learner&rsquo;s role, level and goal into a readiness check and a learning path, with a source for every step.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px; align-items: center;">
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <p style="font-size: 15.5px; line-height: 1.7; color: var(--text-muted);">The workflow sends each request to one of two knowledge bases, SaaS onboarding or geospatial APIs. A code step then checks that every learning step cites a source the workflow retrieved. If the sources don&rsquo;t cover a request, the agent says so.</p>
+          <p style="font-size: 15.5px; line-height: 1.7; color: var(--text-muted);">It comes with a developer tutorial that covers authentication, a first curl request, reading the JSON response and fixing common errors. All 10 live API test cases passed.</p>
+          <div class="tag-row"><span class="tag">API Documentation</span><span class="tag">Learning Path Design</span><span class="tag">RAG Knowledge Base</span><span class="tag">Dify + Claude</span></div>
+          <p style="font-size: 12.5px; color: var(--text-muted);">Working prototype. Not yet tested with learners.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="ai-learning-path-agent.html" style="background: var(--text); color: #fff; font-size: 13px; font-weight: 600; padding: 10px 18px; border-radius: 6px;">Read the Case Study &rarr;</a>
+            <a href="https://github.com/zhenyusz/ai-learning-path-agent/blob/main/docs/tutorial.md" target="_blank" rel="noopener" style="border: 1px solid var(--text); color: var(--text); font-size: 13px; font-weight: 600; padding: 9px 18px; border-radius: 6px;">View the API Tutorial &rarr;</a>
+          </div>
+        </div>
+        <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 28px; box-shadow: 0 10px 30px rgba(31, 36, 48, 0.08);">
+          <p style="font-size: 13px; line-height: 1.6; color: var(--text-muted); margin-bottom: 18px;"><strong style="color: var(--text);">Request:</strong> beginner developer, geospatial APIs. &ldquo;Make a first request and read the GeoJSON response.&rdquo;</p>
+          <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px;">
+            <li style="border-top: 1px solid var(--border); padding-top: 16px;"><p style="font-size: 15px; line-height: 1.45; font-weight: 600; color: var(--text);">1. Find the items endpoint in the OpenAPI page</p><p style="font-size: 13px; line-height: 1.6; color: var(--text-muted);">Source: pygeoapi documentation</p></li>
+            <li style="border-top: 1px solid var(--border); padding-top: 16px;"><p style="font-size: 15px; line-height: 1.45; font-weight: 600; color: var(--text);">2. Read a Feature from the response</p><p style="font-size: 13px; line-height: 1.6; color: var(--text-muted);">Source: RFC 7946, the GeoJSON standard</p></li>
+            <li style="border-top: 1px solid var(--border); padding-top: 16px;"><p style="font-size: 15px; line-height: 1.45; font-weight: 600; color: var(--text);">3. Check the coordinate order</p><p style="font-size: 13px; line-height: 1.6; color: var(--text-muted);">Source: RFC 7946, the GeoJSON standard</p></li>
+          </ol>
+          <p style="font-size: 12.5px; color: var(--text-muted); margin-top: 18px;">Step titles from a real test run.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <div class="stroke"></div>
 
   <!-- FEATURED SIMULATION SERIES -->
